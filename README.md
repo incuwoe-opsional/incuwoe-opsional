@@ -18,7 +18,7 @@
 | 9 | 05 | StatefulWidget | [Program](https://github.com/incuwoe-opsional/praktikum-9) |
 | 10 | 06 | Desain GUI, Navigasi, dan Integrasi API dengan JSON Serialization di Flutter | [Program](https://github.com/incuwoe-opsional/praktikum-10) |
 | 11 | 07 | Manajemen State dengan GetX | [Program](https://github.com/incuwoe-opsional/praktikum-11) |
-| 12 | 08 | Ujian Tengah Semester | [Program](https://github.com/incuwoe-opsional/utsmobileprak) |
+| 12 | 08 | Ujian Tengah Semester | [Program]([https://github.com/incuwoe-opsional/utsmobileprak](https://github.com/incuwoe-opsional/pokemok.git)) |
 | 13 | 09 | Akses Lokasi dengan GPS di Flutter | [Program](https://github.com/incuwoe-opsional/praktikum-12) |
 | 14 | 10 | Operasi CRUD (Create, Read, Update, Delete) di Flutter dengan REST API | [Program](https://github.com/incuwoe-opsional/praktikum-13) |
 | 15 | 11 | Ujian Akhir Semester | Menyusul |
