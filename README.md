@@ -7,7 +7,7 @@
 
 | No | Praktikum ke | Topik | Repository |
 | --- | --- | --- | --- |
-| 1 | 01 | Pengenalan Mobile Programming dan Setup Lingkungan | Menyusul |
+| 1 | 01 | Pengenalan Mobile Programming dan Setup Lingkungan | [Program](https://github.com/incuwoe-opsional/praktikum-1) |
 | 2 | 01 | Widget Row dan Column | [Program](https://github.com/incuwoe-opsional/praktikum-2) |
 | 3 | 02 | Pengaturan Layout Row dan Column di Flutter | [Program](https://github.com/incuwoe-opsional/praktikum-3) |
 | 4 | 02 | Widget Flexible dan Expanded | [Program](https://github.com/incuwoe-opsional/praktikum-4) |
