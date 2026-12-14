@@ -21,4 +21,4 @@
 | 12 | 08 | Ujian Tengah Semester | [Program](https://github.com/incuwoe-opsional/pokemok) |
 | 13 | 09 | Akses Lokasi dengan GPS di Flutter | [Program](https://github.com/incuwoe-opsional/praktikum-12) |
 | 14 | 10 | Operasi CRUD (Create, Read, Update, Delete) di Flutter dengan REST API | [Program](https://github.com/incuwoe-opsional/praktikum-13) |
-| 15 | 11 | Ujian Akhir Semester | [Program](https://github.com/incuwoe-opsional/UAS) |
+| 15 | 11 | Ujian Akhir Semester | [Program](https://github.com/incuwoe-opsional/UAS) • [Laporan](https://drive.google.com/file/d/1ZmbpUCO9ejU9h-JgIC5GD7ujs5KqLnqc/view?usp=drive_link) |
